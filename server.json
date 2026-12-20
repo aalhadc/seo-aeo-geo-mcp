@@ -2,9 +2,17 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
   "name": "app.seoaeogeo/seo-aeo-geo",
   "title": "SEO·AEO·GEO",
-  "description": "Audit a page for Google and AI search (ChatGPT, Claude, Perplexity); get a fix pack to apply.",
-  "version": "1.0.0",
+  "description": "Audit a page for Google and AI search (ChatGPT, Claude, Perplexity): 300+ checks and a fix pack to apply.",
+  "version": "1.0.1",
   "websiteUrl": "https://seoaeogeo.app/agents",
-  "repository": { "url": "https://github.com/aispiringcoder4302/seo-aeo-geo-mcp", "source": "github" },
-  "remotes": [{ "type": "streamable-http", "url": "https://seoaeogeo.app/mcp" }]
+  "repository": {
+    "url": "https://github.com/aalhadc/seo-aeo-geo-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://seoaeogeo.app/mcp"
+    }
+  ]
 }

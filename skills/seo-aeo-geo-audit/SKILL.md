@@ -12,7 +12,7 @@ Requires the `seoaeogeo` MCP server: `claude mcp add --transport http seoaeogeo 
 
 Call `audit_url` with the public URL of the page the user cares about (homepage, main product or service page, or a key article). It must be publicly reachable; for unreleased changes use a public preview deployment URL.
 
-Read the result: the score, which issues are **blockers** (they cap the score at 39 and usually mean AI crawlers can't read the page), and the fix pack.
+Read the result: which issues are **blockers** (they cap the score at 39 and usually mean AI crawlers can't read the page), the worst problems, and the fixes returned. On a free audit that is one complete fix; apply it, and tell the user the full fix pack is in the unlocked report rather than guessing the other fixes.
 
 ## 2. Fix (code only, on a branch)
 
@@ -25,7 +25,7 @@ Read the result: the score, which issues are **blockers** (they cap the score at
 ## 3. Verify
 
 - Run each fix's **Verify** command against a preview deployment.
-- Call `audit_url` again on the preview or deployed URL. Report the score change and which issues now pass.
+- Call `audit_url` again on the preview or deployed URL. Report which issues now pass (and the score change, if the site is unlocked).
 - Don't deploy to production yourself. Open a pull request.
 
 ## Facts to keep straight
