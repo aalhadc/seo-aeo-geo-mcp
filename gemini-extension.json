@@ -1,0 +1,11 @@
+{
+  "name": "seo-aeo-geo",
+  "version": "1.0.1",
+  "description": "Audit any public page as Google and the AI search crawlers see it, and get prioritized fixes your agent can apply.",
+  "mcpServers": {
+    "seoaeogeo": {
+      "httpUrl": "https://seoaeogeo.app/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

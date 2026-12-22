@@ -1,0 +1,14 @@
+{
+  "name": "seo-aeo-geo",
+  "description": "SEO, AEO and GEO audit for Claude Code: one plugin with the seoaeogeo MCP server and an audit, fix and re-check skill.",
+  "owner": {
+    "name": "SEO·AEO·GEO"
+  },
+  "plugins": [
+    {
+      "name": "seo-aeo-geo",
+      "source": "./",
+      "description": "SEO, AEO and GEO audit: the seoaeogeo MCP server plus an audit, fix and re-check skill."
+    }
+  ]
+}

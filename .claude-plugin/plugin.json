@@ -1,0 +1,22 @@
+{
+  "name": "seo-aeo-geo",
+  "version": "1.0.1",
+  "description": "SEO, AEO and GEO audit for Claude Code: the seoaeogeo MCP server plus a skill that audits a page, applies the fixes on a branch and re-checks them.",
+  "author": {
+    "name": "SEO·AEO·GEO",
+    "url": "https://seoaeogeo.app"
+  },
+  "homepage": "https://seoaeogeo.app/agents",
+  "repository": "https://github.com/aalhadc/seo-aeo-geo-mcp",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "aeo",
+    "geo",
+    "ai-search",
+    "audit",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://seoaeogeo.app/privacy",
+  "icon": ".claude-plugin/icon.png"
+}
